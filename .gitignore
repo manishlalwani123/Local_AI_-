@@ -1,0 +1,21 @@
+.claude/
+.claude:settings.json
+.claudeignore
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+chroma/
+uploads/
+conversations/
+runs/
+jobs/
+spaces/
+bench_results/
+projects/
+providers/
+settings.json
